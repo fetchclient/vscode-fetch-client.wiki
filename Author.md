@@ -1,3 +1,3 @@
 ## ✒️ Author
 
-### [Ganesan Chandran](https://ganesan-chandran.github.io/)
+[Ganesan Chandran](https://ganesan-chandran.github.io/)
