@@ -60,8 +60,3 @@ Fetch Client is Visual Studio Code extension which is used to test the Rest API.
   <br/>
   <sup><b>Fetch Client v1.0.0</b></sup>
 </div>
-
-***
-<p align="right">
-<a href="https://github.com/Ganesan-Chandran/vscode-fetch-client/wiki/Features">⏩ Next (Features)</a>
-</p>
