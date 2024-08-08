@@ -23,6 +23,10 @@ Fetch Client is created with below tech stacks.
 
 See the [release notes](https://github.com/Ganesan-Chandran/vscode-fetch-client/blob/main/CHANGELOG.md) for the full set of changes.
 
+## ✒️ Author
+
+[Ganesan Chandran](https://ganesan-chandran.github.io/)
+
 ## 📜 License
 
 See the [license](https://github.com/Ganesan-Chandran/vscode-fetch-client/blob/main/LICENSE) details.
