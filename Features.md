@@ -437,3 +437,8 @@ DO NOT ENTER/EDIT MANUALLY in the below settings. Configuration will be done aut
   <br/>
   <img src="https://github.com/Ganesan-Chandran/vscode-fetch-client/blob/main/images/fetch-client-setting.png?raw=true" alt="Fetch Client settings"/>  
 </div>
+
+***
+<p align="right">
+<a href="https://github.com/Ganesan-Chandran/vscode-fetch-client/wiki/License,-Contribution-&-Author">⏩ Next (License, Contribution & Author)</a>
+</p>
