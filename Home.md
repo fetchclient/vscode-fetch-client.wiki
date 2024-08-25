@@ -22,11 +22,11 @@ Fetch Client is Visual Studio Code extension which is used to test the Rest API.
 * Various post body which are Form, Form-Encoded, Raw (Json, Plain Text, XML), Binary File and GraphQL.
 * Syntax highlight for Response data.
 * Tree view for JSON and XML responses and HTML preview for HTML responses.
-* History, Collection, Environment Variable is supported.
+* History, Collection, **`Encrypted`** Environment Variable is supported.
 * Test the API request and response data without any scripts/code.
 * Generate code snippet for various languages.
 * Save response and test results as File.
-* Export/Import the Fetch Client/Postman/Thunder Client's collections and environment variables.
+* `Bulk Export/Import` the `Fetch Client/Postman/Thunder Client's` collections and environment variables.
 * Add documentation/feedback for each request.
 * Set the environment variable data from the response.
 * Manage the Cookies.
